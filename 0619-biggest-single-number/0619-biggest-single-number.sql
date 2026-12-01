@@ -7,4 +7,3 @@ WHERE num IN (
     GROUP BY num
     HAVING COUNT(*)='1'
 ) 
- 
